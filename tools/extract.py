@@ -133,7 +133,7 @@ CITY_TZ = {
     'Washington, DC': 'America/New_York', 'Aspen': 'America/Denver', 'Cleveland': 'America/New_York',
     'Durham': 'America/New_York', 'Las Vegas': 'America/Los_Angeles', 'San Francisco': 'America/Los_Angeles',
     'Denver': 'America/Denver', 'Seattle': 'America/Los_Angeles', 'College Park': 'America/New_York',
-    'Miami': 'America/New_York', 'Paris': 'Europe/Paris', 'Malibu': 'America/Los_Angeles', 'Palm Springs': 'America/Los_Angeles', 'Newport Beach': 'America/Los_Angeles',
+    'Miami': 'America/New_York', 'Paris': 'Europe/Paris', 'Malibu': 'America/Los_Angeles', 'Palm Springs': 'America/Los_Angeles', 'Newport Beach': 'America/Los_Angeles', 'Big Sky, MT': 'America/Denver',
 }
 
 wb = openpyxl.load_workbook(SRC)
